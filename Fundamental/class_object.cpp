@@ -1,34 +1,38 @@
 #include<iostream>
 #include<string>
 using namespace std;
-
-class Teacher {
-    private:
-    double salary;
-    
-    public:
+class employeedetails {
     string name;
-    string subject;
-    string dept;
-    
-    void ChangeDept(string newDept){
-        dept=newDept;
+    int id;
+    string department;
+    float salary;
+    public:
+    void accept(){
+        cout<<"Enter employee Name:";
+        cin>>name;
+        cout<<"Enter employee id:";
+        cin>>id;
+        cout<<"Enter employee department:";
+        cin>>department;
+        cout<<"Enter employee salary:";
+        cin>>salary;
     }
-    void setSalary(double s){
-        salary=s;
-    }
-    double getSalary(){
-        return salary;
+    void display(){
+        cout<<"Name:"<<name<<endl;
+        cout<<"ID:"<<id<<endl;
+        cout<<"Departmenet:"<<department<<endl;
+        cout<<"Salary:"<<salary<<endl;
     }
 };
-int main() {
-    Teacher t1;
-    t1.name="sayli";
-    t1.subject="OOP";
-    t1.dept="Comp";
-    t1.setSalary(2500);
+int main(){
+    employeedetails emp1;
+    employeedetails emp2;
    
-    
-    cout<<t1.name<<endl;
-    cout<<t1.getSalary();
+    emp1.accept();
+    emp2.accept();
+     cout<<"Employee 1 Detail"<<endl;
+    emp1.display();
+      cout<<"Employee 2 Detail"<<endl;
+    emp2.display();
+    return 0;
 }
